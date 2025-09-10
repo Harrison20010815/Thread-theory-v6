@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>Admin Dashboard</title><link rel="stylesheet" href="/css/style.css"></head><body>
+<header><h1>Admin Dashboard</h1></header>
+<main>
+  <p>Welcome, <%= user.username %></p>
+  <h2>Products</h2>
+  <ul>
+    <% products.forEach(function(p){ %><li><%= p.title %> — R<%= p.price %></li><% }) %>
+  </ul>
+</main>
+</body></html>
